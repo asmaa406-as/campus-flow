@@ -22,10 +22,10 @@ function Navbar() {
   return (
     <header className={styles.topbar}>
       <h2 className={styles.title}>{getTitle(pathname)}</h2>
-      <button className={styles.user} type="button">
+      {/* <button className={styles.user} type="button">
         Alex
         <i className="bi bi-chevron-down" />
-      </button>
+      </button> */}
     </header>
   )
 }
