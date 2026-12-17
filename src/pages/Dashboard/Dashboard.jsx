@@ -27,7 +27,7 @@ function Dashboard() {
         <h1>A little focus. A lot of possibility.</h1>
         <p>Welcome back, {USER_NAME}. Let’s make room for what matters.</p>
       </div>
-      {/* TODO: open Member 4's "create task" modal. For now it goes to the tasks page */}
+      
       <Link to="/tasks" className={styles.newTask}>
         + New task
       </Link>
