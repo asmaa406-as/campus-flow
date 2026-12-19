@@ -43,6 +43,8 @@ function TaskFilters({ filters, courses, onChange, onClear }) {
       <select className={styles.field} name="sort" value={filters.sort} onChange={handleChange}>
         <option value="asc">Due date: nearest</option>
         <option value="desc">Due date: farthest</option>
+        <option value="priorityHigh">Priority: high first</option>
+        <option value="priorityLow">Priority: low first</option>
       </select>
 
       <button type="button" className={styles.field} onClick={onClear}>

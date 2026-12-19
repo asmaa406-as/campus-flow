@@ -7,6 +7,7 @@ import TaskForm from './TaskForm'
 import styles from './Tasks.module.css'
 
 const COLUMNS = ['To Do', 'In Progress', 'Completed']
+const PRIORITY_ORDER = { High: 3, Medium: 2, Low: 1 }
 const EMPTY_FILTERS = { search: '', status: '', priority: '', courseId: '', sort: 'asc' }
 
 function Tasks() {
@@ -77,11 +78,20 @@ function Tasks() {
         (!filters.priority || task.priority === filters.priority) &&
         (!filters.courseId || task.courseId === filters.courseId)
     )
-    .sort((a, b) =>
-      filters.sort === 'asc'
-        ? a.dueDate.localeCompare(b.dueDate)
-        : b.dueDate.localeCompare(a.dueDate)
-    )
+    .sort((a, b) => {
+  const byDate = a.dueDate.localeCompare(b.dueDate)
+
+  switch (filters.sort) {
+    case 'desc':
+      return -byDate
+    case 'priorityHigh':
+      return PRIORITY_ORDER[b.priority] - PRIORITY_ORDER[a.priority] || byDate
+    case 'priorityLow':
+      return PRIORITY_ORDER[a.priority] - PRIORITY_ORDER[b.priority] || byDate
+    default:
+      return byDate
+  }
+});
 
   if (loading) {
     return <p className={styles.state}>Loading tasks...</p>
