@@ -1,0 +1,8 @@
+name = "campus-flow-api"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "campus-flow-db"
+database_id = "b746cf75-6e27-49f2-b354-28d43398f4e3"
