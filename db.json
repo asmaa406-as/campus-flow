@@ -3,7 +3,7 @@
     "name": "Aya Ahmed",
     "email": "lma@example.com",
     "university": "Menoufia University",
-    "theme": "dark"
+    "theme": "light"
   },
   "courses": [
     {
@@ -45,25 +45,15 @@
       "image": "/images/web.png"
     },
     {
-      "id": "6",
-      "name": "Data Structures & Algorithms",
-      "code": "CS210",
-      "instructor": "Dr. Omar Hassan",
-      "description": "Solve problems through efficient structures and algorithmic thinking.",
-      "image": "/images/dataStructure.png"
+      "name": "jhgj",
+      "code": "lkjhg",
+      "instructor": "polikjh",
+      "description": "",
+      "image": "/images/placeholder.png",
+      "id": "mBDL9Ln"
     }
   ],
   "tasks": [
-    {
-      "id": "1",
-      "title": "Build Navbar",
-      "description": "Create a responsive navigation bar",
-      "courseId": "1",
-      "dueDate": "2026-12-20",
-      "priority": "High",
-      "status": "To Do",
-      "updatedAt": "2026-12-12T10:00:00"
-    },
     {
       "id": "2",
       "title": "Database Assignment",
@@ -72,7 +62,37 @@
       "dueDate": "2026-12-25",
       "priority": "Medium",
       "status": "Completed",
-      "updatedAt": "2026-12-13T22:35:33.949Z"
+      "updatedAt": "2026-12-20T06:50:53.125Z"
+    },
+    {
+      "title": "1",
+      "description": "",
+      "courseId": "5",
+      "dueDate": "2026-12-09",
+      "priority": "Low",
+      "status": "In Progress",
+      "updatedAt": "2026-12-20T07:08:53.871Z",
+      "id": "TwAgba0"
+    },
+    {
+      "title": "rrrr",
+      "description": "",
+      "courseId": "1",
+      "dueDate": "2026-12-28",
+      "priority": "High",
+      "status": "Completed",
+      "updatedAt": "2026-12-20T06:55:07.202Z",
+      "id": "XY0Qfgo"
+    },
+    {
+      "title": "777",
+      "description": "",
+      "courseId": "1",
+      "dueDate": "2026-12-15",
+      "priority": "Medium",
+      "status": "In Progress",
+      "updatedAt": "2026-12-20T13:04:27.396Z",
+      "id": "Z814b2w"
     }
   ]
 }
