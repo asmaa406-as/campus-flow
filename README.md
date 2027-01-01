@@ -4,7 +4,7 @@
 
 **A student productivity platform to organize courses, manage tasks, and never miss a deadline.**
 
-[**Live Demo**](https://campus-flow-lovat-nine.vercel.app/) · [**Live API**](https://campus-flow-api.campus-flow.workers.dev) 
+[**Live Demo**](https://campus-flow-lovat-nine.vercel.app/) · [**Live API**](https://campus-flow-api.develop99.workers.dev) 
 
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
@@ -140,7 +140,7 @@ Open the URL printed by Vite (usually `http://localhost:5173`).
 To use a different API (for example the live one), create a `.env` file in the project root:
 
 ```env
-VITE_API_URL=https://campus-flow-api.campus-flow.workers.dev
+VITE_API_URL=https://campus-flow-api.develop99.workers.dev
 ```
 
 ### Scripts
@@ -155,12 +155,12 @@ VITE_API_URL=https://campus-flow-api.campus-flow.workers.dev
 
 ## API Reference
 
-**Base URL:** `https://campus-flow-api.campus-flow.workers.dev` (locally: `http://localhost:3000`)
+**Base URL:** `https://campus-flow-api.develop99.workers.dev` (locally: `http://localhost:3000`)
 
 All requests and responses use JSON. CORS is enabled for all origins. No authentication is required (this is a demo project).
 
 Try it right now (open in your browser):
-[`/courses`](https://campus-flow-api.campus-flow.workers.dev/courses) · [`/tasks`](https://campus-flow-api.campus-flow.workers.dev/tasks) · [`/profile`](https://campus-flow-api.campus-flow.workers.dev/profile)
+[`/courses`](https://campus-flow-api.develop99.workers.dev/courses) · [`/tasks`](https://campus-flow-api.develop99.workers.dev/tasks) · [`/profile`](https://campus-flow-api.develop99.workers.dev/profile)
 
 ### Endpoints
 
@@ -222,10 +222,10 @@ Unknown fields in a request body are ignored.
 
 ```bash
 # List tasks
-curl https://campus-flow-api.campus-flow.workers.dev/tasks
+curl https://campus-flow-api.develop99.workers.dev/tasks
 
 # Create a task
-curl -X POST https://campus-flow-api.campus-flow.workers.dev/tasks \
+curl -X POST https://campus-flow-api.develop99.workers.dev/tasks \
   -H "Content-Type: application/json" \
   -d '{
     "title": "Prepare presentation",
@@ -237,12 +237,12 @@ curl -X POST https://campus-flow-api.campus-flow.workers.dev/tasks \
   }'
 
 # Move it to "In Progress" (replace TASK_ID with the id returned above)
-curl -X PATCH https://campus-flow-api.campus-flow.workers.dev/tasks/TASK_ID \
+curl -X PATCH https://campus-flow-api.develop99.workers.dev/tasks/TASK_ID \
   -H "Content-Type: application/json" \
   -d '{ "status": "In Progress" }'
 
 # Delete it
-curl -X DELETE https://campus-flow-api.campus-flow.workers.dev/tasks/TASK_ID
+curl -X DELETE https://campus-flow-api.develop99.workers.dev/tasks/TASK_ID
 ```
 
 Example response of `POST /tasks`:
